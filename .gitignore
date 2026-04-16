@@ -1,0 +1,20 @@
+# Dataset files (too large for GitHub)
+Online Retail.xlsx
+online_retail.csv
+
+# Report (kept local only)
+report/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
